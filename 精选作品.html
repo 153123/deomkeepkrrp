@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+		<meta charset="utf-8">
+		<title>精选作品</title>
+		<style type="text/css">
+			body{
+			background-image: url("img/背景图片.jpg");
+			background-repeat: no-repeat;
+			background-size: cover;	
+			}
+			#fangw{
+				text-align: center;
+				position:fixed;
+				bottom: 20px;
+				left: 0%;
+				width: 100%;
+			}
+			.hezi{display: flex;
+			justify-content: space-between;
+			align-items: flex-start;
+			gap: 40px;
+			margin-bottom: 50px;
+			}
+			.ziti{
+				width: 65%;
+				padding-left: 5px;	
+			}
+			.tutupp{
+				width: 380px;
+				margin-right: 200px;
+				background-image: url("img/竹韵新生.jpg");
+				width: 400px;
+				height: 200px;
+			}
+			.textziti{
+				font-size: 30px;
+				line-height: 1.6;
+				margin-right: 400px;
+			}
+			.box{
+				width: 500px;
+				height: 300px;
+				background-image: url("img/智能健康管理.jpg");
+				
+				background-repeat: no-repeat;/*背景不重复*/
+				background-size: cover;/*背景覆盖*/
+				overflow: hidden;/*背景裁剪*/
+				position: relative;/*位置相对*/
+			}
+			.box hgroup{
+				width: 400px;
+				height: 200px;
+				background-color: rgba(0, 0, 0, 0.5);
+				position: absolute;
+				left: 0px;
+				top: -400px;
+			}
+			.box:hover hgroup{
+				position: absolute;
+				left: 0px;
+				top: 0px;
+				transition-property: all;
+				transition-duration: 2s;
+				transition-timing-function: ease-in-out;
+			}
+			.box hgroup h2:nth-child(1){
+				text-align: center;
+				color: white;
+				font-size: 70px;
+				font-family: "黑体";
+			}
+			.box hgroup h2:nth-child(2){
+				text-align: center;
+				color: white;
+				font-size: 50px;
+				font-family: "黑体";
+			}
+			@media screen and (max-width:768px){
+				.box{
+					flex-direction: coiumn;
+				}
+				h1{
+					font-size: 20px;
+				}
+				.card{
+					height: 350px;
+				}
+				.pic1,.pic2,.pic3{
+					height: 280px;
+				}
+			}
+		</style>
+		<link href="css/外部样式.css" rel="stylesheet" type="text/css"/>
+		<link href="css/精选作品.css" rel="stylesheet" type="text/css"/>
+		<link href="css/微软雅黑.css" rel="stylesheet" type="text/css"/>
+		
+		
+	</head>
+	<body>
+		<h2 class="navCon" >精选作品</h2>
+		<hr>
+		
+		<div>
+			<div class="hezi">
+				<div class="hezi">
+				<h4>作品介绍1</h4>
+				<p class="textziti">
+					《Health+智能健康管理APP》
+						亮点：极简视觉+动态数据可视化，搭配“健康伙伴”IP微交互，提升用户操作直觉与情感连接，日均使用时长提升35%。
+						成果：获校级数字媒体设计大赛银奖，方案被本地科技公司采纳开发。
+				</p>
+			</div>
+			<div class="tutupp">
+				<div class="box">
+				<hgroup>
+						<img src="./img/智能健康管理.jpg" alt="智能健康管理" width="500"/>
+				</hgroup>
+				</div>
+			</div>	
+		</div>	
+		<div class="hezi">
+				<div class="hezi">
+				<h4>作品介绍2</h4>
+				<p class="textziti">
+					《竹韵新生——传统竹编工艺品牌重塑》
+					亮点：提取竹编结构做核心视觉符号，结合环保模块化包装与年轻化色彩，适配现代审美与实用需求。
+					成果：合作推出限量茶具套装，首月销售额破50万元。
+				</p>
+				</div>
+				<div class="tutupp">
+					<img src="./img/竹韵新生.jpg" alt="竹韵新生" width="500"/>
+				</div>
+			</div>
+		</div>
+		<footer id="fangw"><font foce="黑体" size="9"></font>&copy; 2026 张悦 · 视觉传达交互设计 | 山东文化艺术职业学院 · 作品集个人简介 | 保持创造，持续迭代</footer>
+	</body>
+</html>

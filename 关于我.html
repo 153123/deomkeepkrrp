@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<style type="text/css">
+		    body {
+		        background-image: url("img/背景图片.jpg");
+		        background-repeat: no-repeat;
+		        background-size: cover;
+		        font-family: "微软雅黑", sans-serif;
+		    }
+		    #fangw {
+		        text-align: center;
+		        position: fixed;
+		        bottom: 20px;
+		        left: 0%;
+		        width: 100%;
+		    }
+		    .container {
+		        display: flex;
+		        align-items: flex-start; 
+		        gap: 40px; 
+		        margin: 20px;
+		    }
+		    .text-area {
+		        flex: 1; 
+		        font-size: 25px;
+		        line-height: 1.6;
+				}
+		    #tupie {
+		        flex-shrink: 0;
+		        width: 400px;
+		        height: 600px;
+		        overflow: hidden;
+		        transition-duration: 0.3s;
+		        border-radius: 8px; 
+		    }
+		    div img {
+		        width: 100%;
+		        height: 100%;
+		        object-fit: cover; 
+		        transition-duration: 2s;
+		    }
+		    div img:hover {
+		        transform: scale(1.2); 
+		    }
+		</style>
+	</head>
+	<body>
+		<h2 style="text-align: center;">个人简介</h2>
+		    <hr>
+		    <div class="container">
+		        <div class="text-area">
+		            <h3>自我介绍</h3>
+		            <p>我叫张悦，来自山东文化艺术职业学校，是一名视觉传达与交互设计专业的大一学生。始终相信设计是理性逻辑与感性美学的交汇点。在探索用户体验与视觉叙事的平衡中，我擅长将复杂信息转化为直观的界面语言，用动态设计赋予品牌生命力。无论是通过用户研究挖掘需求痛点，还是运用原型工具构建流畅的交互流程，我都致力于创造兼具功能性与情感共鸣的设计方案。未来，我希望在数字产品设计领域深耕，用跨媒介的视觉语言连接人与技术，让设计成为解决问题的艺术。</p >
+		            <h3>个人荣誉</h3>
+		            <ol>
+		                <li>2025年，作品《敦煌数字洞窟——线上沉浸式展览平台》入选“中国数字文博优秀案例”，获省级数字创意类竞赛一等奖。</li>
+		                <li>2025年，主导设计的《Health+智能健康管理APP》获校级数字媒体设计大赛银奖，原型方案被本地健康科技公司采纳并进入开发阶段。</li>
+		            </ol>
+		        </div>
+		        <div id="tupie">
+		            <img src="./img/自己.jpg" alt="自己" width="500"/>
+		        </div>
+		    </div>
+		    <div id="fangw">
+		    	<footer><font foce="黑体" size="9"></font>&copy; 2026 张悦 · 视觉传达交互设计 | 山东文化艺术职业学院 · 作品集个人简介 | 保持创造，持续迭代</footer>
+		    </div>
+		    </div>
+	</body>
+</html>
